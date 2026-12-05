@@ -87,6 +87,8 @@ FB_HARD_ROOM = RX(r"chambres? (à|a|en) (louer|coloc)", r"colocation", r"\bcoloc
                   r"bedroom for rent", r"room in a", r"shared (house|flat|apartment)", r"flat ?share", r"kot\b",
                   r"(1|une?|one) (furnished )?(bed)?room (is )?(available|for rent|à louer)")
 FB_NOISE = RX(r"(à|a) vendre", r"for sale", r"nettoyage", r"cleaning", r"d[ée]m[ée]nagement service", r"garage", r"parking (à|a) louer")
+FURNISHED = RX(r"(?<!un)(?<!non )(?<!not )furnished", r"(?<!non )meubl[ée]", r"(?<!niet )gemeubeld", r"\bmeubel")
+UNFURNISHED = RX(r"\bunfurnished\b", r"non[- ]meubl", r"not furnished", r"pas meubl", r"vide de meubles", r"niet gemeubeld")
 PRICE = re.compile(r"(\d[\d\s.,]{2,6})\s?(€|eur|euros?)|(€|eur)\s?(\d[\d\s.,]{2,6})", re.I)
 
 
@@ -101,6 +103,8 @@ def fb_price(t):
 def fb_classify(p):
     t = p["text"]
     if FB_SEEKING.search(t[:300]) or FB_HARD_ROOM.search(t) or FB_NOISE.search(t[:200]):
+        return None
+    if CFG.get("fb_require_furnished", True) and (not FURNISHED.search(t) or UNFURNISHED.search(t)):
         return None
     whole, room = FB_WHOLE.search(t), FB_ROOM.search(t)
     two_bed = re.search(r"\b(2|two|deux|3|three|trois)[\s-]*(bed|bedroom|chambres?|ch\b)|\b2br\b", t, re.I)
