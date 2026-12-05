@@ -76,7 +76,7 @@ FB_ROOM = RX(r"\broom\b(?! ?(apartment|flat))", r"\bchambre (à|a) louer\b", r"\
              r"\bstudio\b")
 FB_SEEKING = RX(r"\b(i am|i'm|we are|we're) (looking|searching)\b", r"\bje cherche\b", r"\bnous cherchons\b",
                 r"\bon cherche\b", r"\blooking for (a|an)\b", r"\bsearching for\b", r"\bISO\b")
-FB_AREA = RX(r"ixelles", r"elsene", r"\b1050\b", r"avenue louise", r"quartier louise", r"louiza", r"ch[aâ]telain", r"flagey", r"[ée]tangs", r"cambre",
+FB_AREA = RX(r"ixelles", r"elsene", r"\b1050\b", r"avenue louise", r"quartier louise", r"galerie louise", r"louiza", r"ch[aâ]telain", r"flagey", r"[ée]tangs", r"cambre",
              r"abbaye", r"brugmann", r"toison", r"porte de namur", r"saint[- ]boniface", r"matonge", r"fernand cocq",
              r"place stéphanie|stephanie", r"bailli", r"ulb\b", r"uccle", r"saint[- ]gilles", r"\b1180\b", r"\b1060\b")
 FB_DEAL = RX(r"leaving", r"moving out", r"relocat", r"take ?over", r"lease transfer", r"reprise", r"reprendre",
