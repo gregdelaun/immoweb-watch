@@ -77,9 +77,12 @@ FB_ROOM = RX(r"\broom\b(?! ?(apartment|flat))", r"\bchambre (à|a) louer\b", r"\
 FB_SEEKING = RX(r"\b(i am|i'm|we are|we're) (currently )?(looking|searching)\b", r"\bje cherche\b", r"\bnous cherchons\b",
                 r"(sommes|suis) (actuellement )?(à|a) la recherche", r"\brecherche (un|une|d'un|nouveau|appartement)", r"looking for a (flat|apartment|place|room)",
                 r"\bon cherche\b", r"\blooking for (a|an)\b", r"\bsearching for\b", r"\bISO\b")
-FB_AREA = RX(r"ixelles", r"elsene", r"\b1050\b", r"avenue louise", r"quartier louise", r"galerie louise", r"louiza", r"ch[aâ]telain", r"flagey", r"[ée]tangs", r"cambre",
-             r"abbaye", r"brugmann", r"toison", r"porte de namur", r"saint[- ]boniface", r"matonge", r"fernand cocq",
-             r"place stéphanie|stephanie", r"bailli", r"ulb\b", r"uccle", r"saint[- ]gilles", r"\b1180\b", r"\b1060\b")
+FB_AREA = RX(r"ixelles", r"elsene", r"\b1050\b", r"\b1180\b", r"\b1170\b", r"uccle", r"ukkel", r"boitsfort", r"bosvoorde",
+             r"cambre", r"ter kamer", r"abbaye", r"[ée]tangs", r"flagey", r"ch[aâ]telain", r"avenue louise", r"galerie louise",
+             r"quartier louise", r"bascule", r"vleurgat", r"brugmann", r"\bulb\b", r"saint[- ]job", r"sint[- ]job", r"churchill",
+             r"observatoire", r"fort[- ]jaco", r"vert[- ]chasseur", r"prince d.orange", r"messidor", r"coghen", r"cavell",
+             r"vanderkindere", r"altitude 100", r"coin du balai", r"place wiener", r"keym", r"tercoigne", r"floréal|floreal",
+             r"le logis", r"drève|dreve", r"franklin roosevelt", r"diane", r"boondael", r"solbosch")
 FB_DEAL = RX(r"leaving", r"moving out", r"relocat", r"take ?over", r"lease transfer", r"reprise", r"reprendre",
              r"sublet", r"sous[- ]?loc", r"\burgent", r"je quitte", r"nous quittons", r"d[ée]m[ée]nage",
              r"furniture included", r"fully furnished", r"meubl[ée]", r"furnished")
