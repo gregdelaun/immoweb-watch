@@ -74,7 +74,8 @@ FB_WHOLE = RX(r"\b(2|two|deux|3|three|trois)[\s-]*(bed|bedroom|chambres?|ch\b|sl
 FB_ROOM = RX(r"\broom\b(?! ?(apartment|flat))", r"\bchambre (à|a) louer\b", r"\bcolocation\b", r"\bcoloc\b",
              r"\broommates?\b", r"\bflatmates?\b", r"\bhousemates?\b", r"\bkot\b", r"\bshared\b", r"\bcoliving\b",
              r"\bstudio\b")
-FB_SEEKING = RX(r"\b(i am|i'm|we are|we're) (looking|searching)\b", r"\bje cherche\b", r"\bnous cherchons\b",
+FB_SEEKING = RX(r"\b(i am|i'm|we are|we're) (currently )?(looking|searching)\b", r"\bje cherche\b", r"\bnous cherchons\b",
+                r"(sommes|suis) (actuellement )?(à|a) la recherche", r"\brecherche (un|une|d'un|nouveau|appartement)", r"looking for a (flat|apartment|place|room)",
                 r"\bon cherche\b", r"\blooking for (a|an)\b", r"\bsearching for\b", r"\bISO\b")
 FB_AREA = RX(r"ixelles", r"elsene", r"\b1050\b", r"avenue louise", r"quartier louise", r"galerie louise", r"louiza", r"ch[aâ]telain", r"flagey", r"[ée]tangs", r"cambre",
              r"abbaye", r"brugmann", r"toison", r"porte de namur", r"saint[- ]boniface", r"matonge", r"fernand cocq",
@@ -82,6 +83,10 @@ FB_AREA = RX(r"ixelles", r"elsene", r"\b1050\b", r"avenue louise", r"quartier lo
 FB_DEAL = RX(r"leaving", r"moving out", r"relocat", r"take ?over", r"lease transfer", r"reprise", r"reprendre",
              r"sublet", r"sous[- ]?loc", r"\burgent", r"je quitte", r"nous quittons", r"d[ée]m[ée]nage",
              r"furniture included", r"fully furnished", r"meubl[ée]", r"furnished")
+FB_HARD_ROOM = RX(r"chambres? (à|a|en) (louer|coloc)", r"colocation", r"\bcoloc\b", r"room (for rent|available)",
+                  r"bedroom for rent", r"room in a", r"shared (house|flat|apartment)", r"flat ?share", r"kot\b",
+                  r"(1|une?|one) (furnished )?(bed)?room (is )?(available|for rent|à louer)")
+FB_NOISE = RX(r"(à|a) vendre", r"for sale", r"nettoyage", r"cleaning", r"d[ée]m[ée]nagement service", r"garage", r"parking (à|a) louer")
 PRICE = re.compile(r"(\d[\d\s.,]{2,6})\s?(€|eur|euros?)|(€|eur)\s?(\d[\d\s.,]{2,6})", re.I)
 
 
@@ -95,7 +100,7 @@ def fb_price(t):
 
 def fb_classify(p):
     t = p["text"]
-    if FB_SEEKING.search(t[:250]):
+    if FB_SEEKING.search(t[:300]) or FB_HARD_ROOM.search(t) or FB_NOISE.search(t[:200]):
         return None
     whole, room = FB_WHOLE.search(t), FB_ROOM.search(t)
     two_bed = re.search(r"\b(2|two|deux|3|three|trois)[\s-]*(bed|bedroom|chambres?|ch\b)|\b2br\b", t, re.I)
