@@ -115,6 +115,8 @@ def fb_classify(p):
         return None
     if not whole or (room and not two_bed):
         return None
+    if not FB_AREA.search(t):
+        return None
     price = fb_price(t)
     if price and price > CFG["fb_max_price"]:
         return None
