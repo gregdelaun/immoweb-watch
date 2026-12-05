@@ -1,0 +1,21 @@
+{
+  "fb_groups": [
+    "https://www.facebook.com/groups/BXLALOUER",
+    "https://www.facebook.com/groups/BrusselsForRent",
+    "https://www.facebook.com/groups/brusselshousing",
+    "https://www.facebook.com/groups/ixelles",
+    "https://www.facebook.com/groups/expatsbelgium"
+  ],
+  "fb_posts_per_group": 25,
+  "fb_newer_than": "1 day",
+  "fb_max_price": 3200,
+  "fb_min_score": 3,
+  "apify_monthly_budget_usd": 4.9,
+  "immoweb_url": "https://www.immoweb.be/fr/search-results/maison-et-appartement/a-louer/ixelles/1050?countries=BE&isFurnished=true&minBedroomCount=2&maxPrice=3000&orderBy=newest",
+  "stale_days": 45,
+  "underpriced_ratio": 0.82,
+  "min_surface_luxury": 95,
+  "max_immo_per_mail": 12,
+  "signature": "Grégoire & Aurélie",
+  "immoweb_enabled": false
+}
