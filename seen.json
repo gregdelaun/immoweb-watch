@@ -1,7 +1,7 @@
 {
  "failures": 0,
- "last_run": "2026-12-05T09:28:37+00:00",
- "online": 55,
+ "last_run": "2026-12-05T18:20:38+00:00",
+ "online": 56,
  "seeded": true,
  "seen": {
   "20589006": {
@@ -1947,6 +1947,42 @@
    "title": "Appartement 2 chambres MEUBLE",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/22036741"
+  },
+  "22044553": {
+   "agency": "BATHIM RESIDENTIAL",
+   "bedrooms": 2,
+   "costs": 280,
+   "epc": null,
+   "id": 22044553,
+   "image": "https://media-resize.immowebstatic.be/classifieds/6ca8994e-34e8-47d3-a45a-82babe57a439/736x736/436982d66eca8e20dc554d7c3d5666ca.jpg",
+   "locality": "Uccle",
+   "postal": "1180",
+   "price_label": "1 700 € (+ 280 €)",
+   "rent": 1700,
+   "seen_at": "2026-12-05T18:20:36+00:00",
+   "street": "Avenue de l'Observatoire 3A",
+   "surface": 100,
+   "title": "Ground_Floor 2 ch",
+   "type": "GROUND_FLOOR",
+   "url": "https://www.immoweb.be/fr/annonce/22044553"
+  },
+  "22044659": {
+   "agency": "PRIVATE",
+   "bedrooms": 2,
+   "costs": null,
+   "epc": "C",
+   "id": 22044659,
+   "image": "https://media-resize.immowebstatic.be/classifieds/b6e93572-af0f-4c56-baca-b4ec45939c67/736x736/8352e60c185c1c435aeb31863eeea87d.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 800 €/mois",
+   "rent": 1800,
+   "seen_at": "2026-12-05T18:20:36+00:00",
+   "street": "Chaussée de Boondael x",
+   "surface": 95,
+   "title": "Ixelles – Magnifique duplex meublé 2 chambres et terrasse",
+   "type": "DUPLEX",
+   "url": "https://www.immoweb.be/fr/annonce/22044659"
   },
   "7192948": {
    "agency": "Expressimmo SA",
