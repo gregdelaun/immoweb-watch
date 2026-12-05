@@ -8,7 +8,7 @@
   ],
   "fb_posts_per_group": 60,
   "fb_newer_than": "1 day",
-  "fb_max_price": 3200,
+  "fb_max_price": 1800,
   "fb_require_furnished": true,
   "fb_min_score": 3,
   "apify_monthly_budget_usd": 4.9,
