@@ -1,7 +1,7 @@
 {
  "failures": 0,
- "last_run": "2026-12-07T04:11:45+00:00",
- "online": 55,
+ "last_run": "2026-12-07T15:32:33+00:00",
+ "online": 57,
  "seeded": true,
  "seen": {
   "20589006": {
@@ -1983,6 +1983,42 @@
    "title": "Ixelles – Magnifique duplex meublé 2 chambres et terrasse",
    "type": "DUPLEX",
    "url": "https://www.immoweb.be/fr/annonce/22044659"
+  },
+  "22046578": {
+   "agency": "BATHIM RESIDENTIAL",
+   "bedrooms": 2,
+   "costs": 280,
+   "epc": null,
+   "id": 22046578,
+   "image": "https://media-resize.immowebstatic.be/classifieds/f8e23f07-5cd2-45f3-9f26-418a8d952a41/736x736/436982d66eca8e20dc554d7c3d5666ca.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 700 € (+ 280 €)",
+   "rent": 1700,
+   "seen_at": "2026-12-07T15:32:31+00:00",
+   "street": "Avenue de l'Observatoire 3A",
+   "surface": 100,
+   "title": "Ground_Floor 2 ch",
+   "type": "GROUND_FLOOR",
+   "url": "https://www.immoweb.be/fr/annonce/22046578"
+  },
+  "22047193": {
+   "agency": "PRIVATE",
+   "bedrooms": 2,
+   "costs": 295,
+   "epc": null,
+   "id": 22047193,
+   "image": "https://media-resize.immowebstatic.be/classifieds/7101d07a-c18a-4950-a6a4-ac6e13ce96e9/736x736/cc561c990ff42f7963b14ba361b656a7.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 800 € (+ 295 €)",
+   "rent": 1800,
+   "seen_at": "2026-12-07T15:32:31+00:00",
+   "street": "Avenue Des Courses - Wedrennenlaan 5",
+   "surface": null,
+   "title": "QUARTIER DE LA CAMBRE - APPARTEMENT RENOVE ET MEUBLE",
+   "type": "GROUND_FLOOR",
+   "url": "https://www.immoweb.be/fr/annonce/22047193"
   },
   "7192948": {
    "agency": "Expressimmo SA",
