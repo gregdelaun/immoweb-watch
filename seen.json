@@ -1,6 +1,6 @@
 {
  "failures": 0,
- "last_run": "2026-12-08T15:53:49+00:00",
+ "last_run": "2026-12-09T01:37:10+00:00",
  "online": 57,
  "seeded": true,
  "seen": {
@@ -2037,6 +2037,24 @@
    "title": "IXELLES - A deux pas du Bois de la Cambre",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/22047703"
+  },
+  "22051333": {
+   "agency": "VICTOIRE JUNOT - Location",
+   "bedrooms": 2,
+   "costs": 250,
+   "epc": "D",
+   "id": 22051333,
+   "image": "https://media-resize.immowebstatic.be/classifieds/550e0d62-1730-4587-815c-675c3cb96d48/736x736/8223fe8bf3c33005330a09d83a509b3e.jpg",
+   "locality": "Uccle",
+   "postal": "1180",
+   "price_label": "1 850 € (+ 250 €)",
+   "rent": 1850,
+   "seen_at": "2026-12-09T01:37:08+00:00",
+   "street": "DRÈVE DU SÉNÉCHAL 2",
+   "surface": 105,
+   "title": "Vivier d'Oie - Bel appartement rénové et joliment meublé 2 chambres",
+   "type": "APARTMENT",
+   "url": "https://www.immoweb.be/fr/annonce/22051333"
   },
   "7192948": {
    "agency": "Expressimmo SA",
