@@ -1,6 +1,6 @@
 {
  "failures": 0,
- "last_run": "2026-12-09T13:36:14+00:00",
+ "last_run": "2026-12-10T04:32:46+00:00",
  "online": 56,
  "seeded": true,
  "seen": {
@@ -2091,6 +2091,24 @@
    "title": "Ground_Floor 2 ch",
    "type": "GROUND_FLOOR",
    "url": "https://www.immoweb.be/fr/annonce/22053336"
+  },
+  "22054733": {
+   "agency": "BATHIM RESIDENTIAL",
+   "bedrooms": 2,
+   "costs": 295,
+   "epc": "A",
+   "id": 22054733,
+   "image": "https://media-resize.immowebstatic.be/classifieds/6323456b-921b-4404-90ce-7ae7bd9446bc/736x736/91c9d94e2eea41773dada7e4700fb90b.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 800 € (+ 295 €)",
+   "rent": 1800,
+   "seen_at": "2026-12-10T04:32:41+00:00",
+   "street": "Avenue des Courses 5",
+   "surface": null,
+   "title": "Magnifique appartement rénové 2 chambres meublé",
+   "type": "GROUND_FLOOR",
+   "url": "https://www.immoweb.be/fr/annonce/22054733"
   },
   "7192948": {
    "agency": "Expressimmo SA",
