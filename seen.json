@@ -1,6 +1,6 @@
 {
  "failures": 0,
- "last_run": "2026-12-11T10:10:07+00:00",
+ "last_run": "2026-12-12T03:26:29+00:00",
  "online": 56,
  "seeded": true,
  "seen": {
@@ -2163,6 +2163,24 @@
    "title": "Magnifique appart 2CH meublé avec terrasse- Uccle",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/22058668"
+  },
+  "22060973": {
+   "agency": "You Real Estate",
+   "bedrooms": 2,
+   "costs": 250,
+   "epc": "E",
+   "id": 22060973,
+   "image": "https://media-resize.immowebstatic.be/classifieds/0a03e052-128b-49bf-9cfc-e9ff726ffa84/736x736/da99b9d9eb491c95ba2055392533096c.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "2 150 € (+ 250 €)",
+   "rent": 2150,
+   "seen_at": "2026-12-12T03:26:27+00:00",
+   "street": "Rue Jules Lejeune 3",
+   "surface": 133,
+   "title": "Magnifique appartement 2 chambres - MEUBLE - Place Brugmann",
+   "type": "APARTMENT",
+   "url": "https://www.immoweb.be/fr/annonce/22060973"
   },
   "7192948": {
    "agency": "Expressimmo SA",
