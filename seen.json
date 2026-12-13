@@ -1,7 +1,7 @@
 {
  "failures": 0,
- "last_run": "2026-12-12T18:44:30+00:00",
- "online": 55,
+ "last_run": "2026-12-13T07:45:50+00:00",
+ "online": 54,
  "seeded": true,
  "seen": {
   "20589006": {
@@ -2181,6 +2181,24 @@
    "title": "Magnifique appartement 2 chambres - MEUBLE - Place Brugmann",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/22060973"
+  },
+  "22062563": {
+   "agency": "PRIVATE",
+   "bedrooms": 2,
+   "costs": 400,
+   "epc": "E",
+   "id": 22062563,
+   "image": "https://media-resize.immowebstatic.be/classifieds/8760d159-8d68-4907-abcd-84b2d59de789/736x736/f7300426104787c8ac34522b0a8175fa.jpg",
+   "locality": "Bruxelles",
+   "postal": "1050",
+   "price_label": "1 850 € (+ 400 €)",
+   "rent": 1850,
+   "seen_at": "2026-12-13T07:45:48+00:00",
+   "street": "Avenue Louise 471",
+   "surface": 127,
+   "title": "Avenue Louise – Appartement de standing meublé",
+   "type": "APARTMENT",
+   "url": "https://www.immoweb.be/fr/annonce/22062563"
   },
   "7192948": {
    "agency": "Expressimmo SA",
