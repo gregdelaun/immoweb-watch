@@ -1,6 +1,6 @@
 {
  "failures": 0,
- "last_run": "2026-12-13T23:12:38+00:00",
+ "last_run": "2026-12-14T10:49:09+00:00",
  "online": 54,
  "seeded": true,
  "seen": {
@@ -2199,6 +2199,42 @@
    "title": "Avenue Louise – Appartement de standing meublé",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/22062563"
+  },
+  "22063319": {
+   "agency": "PRIVATE",
+   "bedrooms": 2,
+   "costs": 60,
+   "epc": "D",
+   "id": 22063319,
+   "image": "https://media-resize.immowebstatic.be/classifieds/e54d517d-0d6d-46dd-ba81-cd334fa3bd49/736x736/214ca641fa3ee74dd074dbc773b0953c.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 490 € (+ 60 €)",
+   "rent": 1490,
+   "seen_at": "2026-12-14T10:49:06+00:00",
+   "street": "Chaussée d'Ixelles 363",
+   "surface": 91,
+   "title": "FLAGEY FURNIDHED APPT 91M2 2BED FULLY EQUIPED",
+   "type": "APARTMENT",
+   "url": "https://www.immoweb.be/fr/annonce/22063319"
+  },
+  "22063512": {
+   "agency": "Address Real Estate",
+   "bedrooms": 2,
+   "costs": 300,
+   "epc": "G",
+   "id": 22063512,
+   "image": "https://media-resize.immowebstatic.be/classifieds/dc0c701e-9864-4ae2-a780-7b5253cb1df7/736x736/92a1e3ba857a661508d1838ae9947f61.jpg",
+   "locality": "IXELLES",
+   "postal": "1050",
+   "price_label": "1 450 € (+ 300 €)",
+   "rent": 1450,
+   "seen_at": "2026-12-14T10:49:06+00:00",
+   "street": "Rue de Tenbosch 125",
+   "surface": null,
+   "title": "Appartement meublé tout confort au Chatelain",
+   "type": "DUPLEX",
+   "url": "https://www.immoweb.be/fr/annonce/22063512"
   },
   "7192948": {
    "agency": "Expressimmo SA",
