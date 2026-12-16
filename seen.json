@@ -1,7 +1,7 @@
 {
  "failures": 0,
- "last_run": "2026-12-16T14:55:15+00:00",
- "online": 57,
+ "last_run": "2026-12-16T22:28:57+00:00",
+ "online": 58,
  "seeded": true,
  "seen": {
   "20589006": {
@@ -2325,6 +2325,24 @@
    "title": "ROOSEVELT - SUPERBE  APPARTEMENT MEUBLE - 2 CHAMBRES",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/22069680"
+  },
+  "22070181": {
+   "agency": "VICTOIRE JUNOT - Location",
+   "bedrooms": 2,
+   "costs": 215,
+   "epc": "F",
+   "id": 22070181,
+   "image": "https://media-resize.immowebstatic.be/classifieds/c333408d-7d78-4454-8f96-c17ed9f87315/736x736/74abcacfbb0ddbb6ad20a601a5fa74db.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 850 € (+ 215 €)",
+   "rent": 1850,
+   "seen_at": "2026-12-16T22:28:55+00:00",
+   "street": "RUE CÉSAR FRANCK 35",
+   "surface": 90,
+   "title": "IXELLES/CIMETIÈRE D’IXELLES - Penthouse meublé 2 Chambres avec Terrasse",
+   "type": "PENTHOUSE",
+   "url": "https://www.immoweb.be/fr/annonce/22070181"
   },
   "7192948": {
    "agency": "Expressimmo SA",
