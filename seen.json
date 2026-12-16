@@ -1,7 +1,7 @@
 {
  "failures": 0,
- "last_run": "2026-12-16T03:40:21+00:00",
- "online": 55,
+ "last_run": "2026-12-16T14:55:15+00:00",
+ "online": 57,
  "seeded": true,
  "seen": {
   "20589006": {
@@ -39,6 +39,24 @@
    "title": "Belle appartement meublé deux chambres",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/20862100"
+  },
+  "21466705": {
+   "agency": "Gestimo",
+   "bedrooms": 2,
+   "costs": 155,
+   "epc": "C",
+   "id": 21466705,
+   "image": "https://media-resize.immowebstatic.be/classifieds/e5b4a5d2-1c9b-4bdd-8305-067eb322889b/736x736/819ae0cd432a3521ce3bbb6bae52a33a.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 950 € (+ 155 €)",
+   "rent": 1950,
+   "seen_at": "2026-12-16T14:55:12+00:00",
+   "street": "Rue Simonis 23",
+   "surface": 110,
+   "title": "Appart meublé 2 ch, terrasse et box – Quartier Châtelain",
+   "type": "APARTMENT",
+   "url": "https://www.immoweb.be/fr/annonce/21466705"
   },
   "21715607": {
    "agency": "IKOAB",
@@ -2271,6 +2289,42 @@
    "title": "Flagey / Appartement +- 93 m² MEUBLE",
    "type": "APARTMENT",
    "url": "https://www.immoweb.be/fr/annonce/22068234"
+  },
+  "22069584": {
+   "agency": "Address Real Estate",
+   "bedrooms": 2,
+   "costs": 300,
+   "epc": "G",
+   "id": 22069584,
+   "image": "https://media-resize.immowebstatic.be/classifieds/8e2d5deb-6922-454d-b2b9-c9b348ae92c6/736x736/92a1e3ba857a661508d1838ae9947f61.jpg",
+   "locality": "IXELLES",
+   "postal": "1050",
+   "price_label": "1 450 € (+ 300 €)",
+   "rent": 1450,
+   "seen_at": "2026-12-16T14:55:12+00:00",
+   "street": "Rue de Tenbosch 125",
+   "surface": null,
+   "title": "Appartement meublé tout confort au Chatelain",
+   "type": "DUPLEX",
+   "url": "https://www.immoweb.be/fr/annonce/22069584"
+  },
+  "22069680": {
+   "agency": "The Wolf Properties",
+   "bedrooms": 2,
+   "costs": 335,
+   "epc": "B",
+   "id": 22069680,
+   "image": "https://media-resize.immowebstatic.be/classifieds/db18506b-4ca9-40eb-8550-576bff608665/736x736/3e1a9bb55adeb3eb86fc67135bb11fc1.jpg",
+   "locality": "Ixelles",
+   "postal": "1050",
+   "price_label": "1 790 € (+ 335 €)",
+   "rent": 1790,
+   "seen_at": "2026-12-16T14:55:12+00:00",
+   "street": "Avenue du Brésil 10",
+   "surface": 102,
+   "title": "ROOSEVELT - SUPERBE  APPARTEMENT MEUBLE - 2 CHAMBRES",
+   "type": "APARTMENT",
+   "url": "https://www.immoweb.be/fr/annonce/22069680"
   },
   "7192948": {
    "agency": "Expressimmo SA",
